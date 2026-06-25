@@ -1,7 +1,3 @@
-# README (1)
-
----
-
 # 🇺🇸 English
 
 ## Metal Blaze
